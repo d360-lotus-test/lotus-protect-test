@@ -16,4 +16,6 @@ Round4 LOTUS.
 
 Rapid GITHUB.
 
-![Lotus test image](../assets/images/test.svg)
+![Lotus test image](../assets/Images/test.svg)
+
+Image round trip.
