@@ -15,3 +15,5 @@ Lotus edit B.
 Round4 LOTUS.
 
 Rapid GITHUB.
+
+![Lotus test image](../assets/images/test.svg)
