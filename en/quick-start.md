@@ -1,5 +1,7 @@
 ---
 title: Quick start LT
+slug: my-custom-slug
+description: Front matter description test
 seo:
   title: Quick start LT
 ---
