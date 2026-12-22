@@ -1,5 +1,5 @@
 ---
-title: Quick start
+title: Quick start GH
 ---
 
 This is a sample page for testing the Lotus sync.
