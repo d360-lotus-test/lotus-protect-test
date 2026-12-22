@@ -1,1 +1,1 @@
-{"serializerVersion":1,"languages":[{"code":"en","default":true}],"nodes":[{"paths":[{"langs":["en"],"path":"guides/README.md"}],"children":[{"paths":[{"langs":["en"],"path":"guides/alerts-renamed.md"}]},{"paths":[{"langs":["en"],"path":"quick-start.md"}]}]}]}
+{"serializerVersion":1,"languages":[{"code":"en","default":true}],"nodes":[{"paths":[{"langs":["en"],"path":"guides/README.md"}],"children":[{"paths":[{"langs":["en"],"path":"guides/alerts-renamed.md"}]},{"paths":[{"langs":["en"],"path":"lotus-slug.md"}]}]}]}
