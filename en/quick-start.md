@@ -11,6 +11,6 @@ GitHub edit A.
 GitHub edit C.
 Lotus edit B.
 
-Round4 GITHUB.
+Round4 LOTUS.
 
 Rapid GITHUB.
