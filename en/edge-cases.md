@@ -49,7 +49,7 @@ Hidden text.
 
 </details>
 
-<div class="custom">Raw div</div>
+<div class="custom"><p>Raw div</p></div>
 
 ## Quote
 
@@ -72,3 +72,5 @@ Emoji test: ✅ 🚀
 Footnote ref[^1].
 
 [^1]: The footnote text.
+
+Round trip.
