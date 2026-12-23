@@ -80,3 +80,10 @@ Round trip.
 [dQw4w9WgXcQ](https://www.youtube.com/embed/dQw4w9WgXcQ)
 
 [d360]: # "/iframe"
+
+
+## Raw embeds
+
+<iframe src="https://www.youtube.com/embed/9bZkp7q19f0" width="640" height="360" allowfullscreen></iframe>
+
+<video controls width="400" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"></video>
