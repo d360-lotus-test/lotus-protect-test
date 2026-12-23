@@ -74,3 +74,9 @@ Footnote ref[^1].
 [^1]: The footnote text.
 
 Round trip.
+
+[d360]: # 'iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" width="640" height="360" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" placement="center" allowfullscreen="true" sandbox="allow-scripts allow-same-origin allow-forms allow-presentation allow-popups allow-popups-to-escape-sandbox" referrerpolicy="strict-origin-when-cross-origin"'
+
+[dQw4w9WgXcQ](https://www.youtube.com/embed/dQw4w9WgXcQ)
+
+[d360]: # "/iframe"
